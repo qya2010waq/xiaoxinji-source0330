@@ -24,6 +24,7 @@ function versionJsonPlugin() {
 }
 
 export default defineConfig({
+    base: '/qya2010waq/xiaoxinji-source0330/'
   define: {
     __BUILD_TIME__: JSON.stringify(new Date().toISOString()),
   },
